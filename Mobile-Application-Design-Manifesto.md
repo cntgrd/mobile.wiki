@@ -5,6 +5,10 @@ Work in Progress
 # Outline
 - Introduction
     - Purpose: design, not architecture
+- Functional requirements
+    - What the app will do/offer/display
+    - What the app needs from the backend/device (brief)
+    - What the app must provide to the backend/device (brief)
 - Brand integration (look & feel)
 - User Experience
     - Storyboards
@@ -16,7 +20,7 @@ Work in Progress
         - Error state
         - Required action
         - Device permission
-    - Rationalization (best way to do *x*)
+    - Rationale (usability, clarity, best way)
 - Guidelines
     - Logotype and Icon use (in-app)
     - Color
