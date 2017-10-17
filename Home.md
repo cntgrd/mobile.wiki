@@ -1,0 +1,1 @@
+This is the wiki for the Centigrade Mobile App. It houses related design documents, manifestos, architecture outlines, and other reference material.
